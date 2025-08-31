@@ -1,1 +1,2 @@
-TODO
+### Why only square fuselage cross sections?
+
