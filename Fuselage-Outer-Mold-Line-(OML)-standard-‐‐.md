@@ -1,14 +1,14 @@
 # Objectives
 
-# Standard Cross-Section Shape
+# Cross-Section Shape
 
-# Standard Structural Features
+# Structural Features
 
 ## Longerons
 
 ## Bulkhead Fasteners
 
-# Standard Dimensions
+# Dimensions
 
 ## The cross section dimension multiple (U)
 
