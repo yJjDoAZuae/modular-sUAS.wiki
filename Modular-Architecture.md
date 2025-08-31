@@ -2,11 +2,11 @@
 
 Use case definition
 
-Facilitation of design iteration
-
-Facilitation of system integration
-
-Prioritization of modularity above aerodynamic efficiency
+Priorities:
+* Facilitate design iteration
+* Facilitate system integration
+* Modularity above aerodynamic efficiency
+* Decouple component designs
 
 # Inspiration from other modular architecture standards
 
@@ -25,8 +25,18 @@ Prioritization of modularity above aerodynamic efficiency
 
 ## Fuselage Cube Standard
 
+### Panel types
+
+### Boom bulkheads
+
+### Landing Gear
+
 ## Wing
 
+### Wing to Fuselage Interfaces
+
 ## Empennage
+
+### Empennage to Fuselage Interfaces
 
 ## Propulsion
