@@ -10,9 +10,9 @@
 
 # Standard Dimensions
 
-# The cross section dimension multiple (U)
+## The cross section dimension multiple (U)
 
-# The length dimension multiple (FX)
+## The length dimension multiple (FX)
 
 # Relationship between the Fuselage OML Standard and compliant designs
 
