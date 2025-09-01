@@ -5,17 +5,16 @@ Use case definition
 Priorities:
 * Facilitate design iteration
 * Facilitate system integration
-* Modularity above aerodynamic efficiency
+* Maximize modularity
 * Decouple component designs
+
+Optimization of aerodynamic efficiency is a secondary concern.  In many implementations, achieving a more optimal aircraft sizing and configuration provides a more optimal resulting design efficiency than focused aerodynamic optimization of a sizing and configuration that is not optimized to the mission.
 
 # Inspiration from other modular architecture standards
 
 ## Cubesat
-
 ## Agilepod
-
 ## Shipping containers
-
 ## LEGO bricks
 
 
@@ -27,16 +26,22 @@ Priorities:
 
 ### Panel types
 
-### Boom bulkheads
+### Interstitial bulkhead
+#### Boom bulkhead
 
 ### Landing Gear
 
 ## Wing
 
-### Wing to Fuselage Interfaces
+### Wing to Fuselage Interface
+### Wing to Boom Interface
 
 ## Empennage
 
-### Empennage to Fuselage Interfaces
+### Empennage to Fuselage Interface
+### Empennage to Boom Interface
 
 ## Propulsion
+
+### Propulsion to Fuselage Interface
+### Propulsion to Boom Interface
