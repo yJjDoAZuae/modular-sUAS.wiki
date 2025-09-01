@@ -8,7 +8,7 @@ Priorities:
 * Maximize modularity
 * Decouple component designs
 
-Optimization of aerodynamic efficiency is a secondary concern.  In many implementations, achieving a more optimal aircraft sizing and configuration provides a more optimal resulting design efficiency than focused aerodynamic optimization of a sizing and configuration that is not optimized to the mission.
+Optimization of aerodynamic efficiency is a secondary concern.  In many small UAS design cases, achieving a more optimal aircraft sizing and configuration provides a more better resulting mission efficiency than focused aerodynamic optimization of a sizing and configuration that is not optimized to the mission.
 
 # Inspiration from other modular architecture standards
 
