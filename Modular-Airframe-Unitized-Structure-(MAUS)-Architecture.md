@@ -3,7 +3,7 @@
 Use case definition
 
 Priorities:
-* Facilitate design iteration
+* Facilitate iteration of aircraft sizing and configuration
 * Facilitate system integration
 * Maximize modularity
 * Decouple component designs
