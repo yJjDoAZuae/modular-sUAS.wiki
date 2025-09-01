@@ -2,6 +2,8 @@
 
 # Cross-Section Shape
 
+[dimensioned diagram of the 1U cross section]
+
 # Structural Features
 
 ## Longerons
