@@ -42,6 +42,18 @@ functionalRequirement Modularity4 {
     text: "Interchange or re-ordering of fuselage sections does not affect fuselage structure"
 }
 
+functionalRequirement Modularity5 {
+    text: "OML provides flat exterior panels for system integration"
+}
+
+functionalRequirement Modularity6 {
+    text: "OML provides simple exterior shape for wing interface"
+}
+
+functionalRequirement Modularity7 {
+    text: "OML uses a constant cross section to allow longitudinal relocation of external components such as wings"
+}
+
 physicalRequirement "MAUS-FOS" {
     text: "The MAUS Fuselage Outer Mold Line Standard"
 }
@@ -59,6 +71,10 @@ functionalRequirement Printability3 {
     text: "Printable without support material"
 }
 
+functionalRequirement Assembly1 {
+    text: "Components are self-aligning during assembly"
+}
+
 physicalRequirement "MAUS-FD1" {
     text: "The MAUS mostly printable fuselage design system, revision 1"
 }
@@ -71,10 +87,17 @@ element "Fuselage Design" {
 "MAUS-FOS" - refines -> Modularity2
 "MAUS-FOS" - refines -> Modularity3
 "MAUS-FOS" - refines -> Modularity4
+"MAUS-FOS" - refines -> Modularity5
+"MAUS-FOS" - refines -> Modularity6
+"MAUS-FOS" - refines -> Modularity7
+
 "MAUS-FD1" - refines -> "MAUS-FOS"
+
 "MAUS-FD1" - refines -> Printability1
 "MAUS-FD1" - refines -> Printability2
 "MAUS-FD1" - refines -> Printability3
+
+"MAUS-FD1" - refines -> Assembly1
 
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
