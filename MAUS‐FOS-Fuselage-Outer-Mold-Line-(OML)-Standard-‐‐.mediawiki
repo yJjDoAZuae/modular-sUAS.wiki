@@ -26,39 +26,39 @@ requirementDiagram
 
 direction BT
 
-functionalRequirement Modularity1 {
+functionalRequirement Modularity1:::MAUSFOS {
     text: "Minimally constraining physical interface"
 }
 
-functionalRequirement Modularity2 {
+functionalRequirement Modularity2:::MAUSFOS {
     text: "Allow interchange of fuselage sections"
 }
 
-functionalRequirement Modularity3 {
+functionalRequirement Modularity3:::MAUSFOS {
     text: "Allow re-ordering of fuselage sections"
 }
 
-functionalRequirement Modularity4 {
+functionalRequirement Modularity4:::MAUSFOS {
     text: "Interchange or re-ordering of fuselage sections does not affect fuselage structure"
 }
 
-functionalRequirement Modularity5 {
+functionalRequirement Modularity5:::MAUSFOS {
     text: "OML provides flat exterior panels for system integration"
 }
 
-functionalRequirement Modularity6 {
+functionalRequirement Modularity6:::MAUSFOS {
     text: "OML provides simple exterior shape for wing interface"
 }
 
-functionalRequirement Modularity7 {
+functionalRequirement Modularity7:::MAUSFOS {
     text: "OML uses a constant cross section to allow longitudinal relocation of external components such as wings"
 }
 
-functionalRequirement Modularity8 {
+functionalRequirement Modularity8:::MAUSFOS {
     text: "OML uses standardized dimensions to allow commonality between implementations"
 }
 
-functionalRequirement Modularity {
+functionalRequirement Modularity:::MAUSFOS {
 }
 
 physicalRequirement "MAUS-FOS":::MAUSFOS {
@@ -66,32 +66,32 @@ physicalRequirement "MAUS-FOS":::MAUSFOS {
 }
 
 
-functionalRequirement Printability1 {
+functionalRequirement Printability1:::MAUSFD1 {
     text: "Printable using FDM technology"
 }
 
-functionalRequirement Printability2 {
+functionalRequirement Printability2:::MAUSFD1 {
     text: "Layer orientation aligned to structural performance needs"
 }
 
-functionalRequirement Printability3 {
+functionalRequirement Printability3:::MAUSFD1 {
     text: "Printable without support material"
 }
 
-functionalRequirement Printability {
+functionalRequirement Printability:::MAUSFD1 {
 }
 
-functionalRequirement Assembly1 {
+functionalRequirement Assembly1:::MAUSFD1 {
     text: "Components are self-aligning during assembly"
 }
-functionalRequirement Assembly {
+functionalRequirement Assembly:::MAUSFD1 {
 }
 
-physicalRequirement "MAUS-FD1" {
-    text: "The MAUS mostly printable fuselage design system, revision 1"
+physicalRequirement "MAUS-FD1":::MAUSFD1 {
+    text: "The MAUS mostly printable fuselage design system, type 1"
 }
 
-element "Fuselage Design" {
+element "Fuselage Design":::FuseDes {
     type: "An example design for an aircraft fuselage"
 }
 
@@ -122,5 +122,6 @@ Assembly - contains -> Assembly1
 
 classDef MAUSFOS  fill:#f96,stroke:#333,stroke-width:4px
 classDef MAUSFD1  fill:#ffa,stroke:#000
+classDef FuseDes  fill:#aff,stroke:#000
 
 ```
