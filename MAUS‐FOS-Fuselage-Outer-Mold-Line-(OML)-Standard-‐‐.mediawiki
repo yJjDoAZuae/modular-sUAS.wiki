@@ -18,7 +18,7 @@
 
 # Relationship between the Fuselage OML Standard and compliant designs
 
-<i> TODO: add diagram of requirement tracing relationship </i>
+<i> TODO: add diagram of requirement tracing relationships </i>
 
 
 ```mermaid
@@ -27,17 +27,18 @@ requirementDiagram
 
 direction BT
 
-requirement test_req {
+requirement MAUS_FOS {
     id: 1
-    text: the test text.
-    risk: high
-    verifymethod: test
+}
+
+requirement Modularity {
+    id: 2
 }
 
 element test_entity {
     type: simulation
 }
 
-test_entity - satisfies -> test_req
+MAUS_FOS - satisfies -> Modularity
 
 ```
