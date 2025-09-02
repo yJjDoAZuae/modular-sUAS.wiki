@@ -27,18 +27,16 @@ requirementDiagram
 
 direction BT
 
-requirement MAUS_FOS {
-    id: 1
+requirement MAUS-FOS {
 }
 
 requirement Modularity {
-    id: 2
 }
 
-element test_entity {
-    type: simulation
+element Fuselage Design {
 }
 
-MAUS_FOS - satisfies -> Modularity
+MAUS-FOS - satisfies -> Modularity
+Fuselage Design - satisfies -> MAUS-FOS
 
 ```
