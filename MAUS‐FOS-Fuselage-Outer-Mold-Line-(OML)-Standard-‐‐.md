@@ -20,6 +20,7 @@
 
 [add diagram of requirement tracing relationship]
 
+```mermaid
  requirementDiagram
 
     requirement test_req {
@@ -35,3 +36,4 @@
 
     test_entity - satisfies -> test_req
 
+```
