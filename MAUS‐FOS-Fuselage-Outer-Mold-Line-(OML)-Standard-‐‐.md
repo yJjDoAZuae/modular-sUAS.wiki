@@ -23,7 +23,7 @@
 ```mermaid
  requirementDiagram
 
-direction BT
+direction TB
 
     requirement test_req {
     id: 1
