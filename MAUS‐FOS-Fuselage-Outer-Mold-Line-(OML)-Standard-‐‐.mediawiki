@@ -26,7 +26,7 @@ requirementDiagram
 
 direction BT
 
-requirement test_req {
+requirement modularity {
     id: 1
     text: the test text.
     risk: high
@@ -37,6 +37,6 @@ element test_entity {
     type: simulation
 }
 
-test_entity - satisfies -> test_req
+test_entity - satisfies -> modularity
 
 ```
