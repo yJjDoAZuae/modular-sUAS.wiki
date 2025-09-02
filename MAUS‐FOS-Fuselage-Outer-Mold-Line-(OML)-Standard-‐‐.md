@@ -4,6 +4,8 @@
 
 _dimensioned diagram of the 1U cross section_
 
+Note: dimensional tolerances are considered application dependent and therefore are not included in the standard
+
 # Structural Features
 
 ## Longerons
