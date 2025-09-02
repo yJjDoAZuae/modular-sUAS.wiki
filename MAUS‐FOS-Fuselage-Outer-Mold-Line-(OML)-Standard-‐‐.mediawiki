@@ -35,16 +35,20 @@ functionalRequirement modularity {
 
 physicalRequirement "MAUS-FOS" {
     id: 2
-    text: the test text.
-    risk: high
-    verifymethod: test
+    text: The MAUS Fuselage Outer Mold Line Standard
 }
 
-element end {
-    type: "test suite"
+physicalRequirement "MAUS-FD1" {
+    id: 3
+    text: The MAUS mostly printable fuselage design system
+}
+
+element "Fuselage Design" {
+    type: "An example design for an aircraft fuselage"
 }
 
 "MAUS-FOS" - refines -> modularity
-end - satisfies -> "MAUS-FOS"
+"MAUS-FD1" - refines -> "MAUS-FOS"
+"Fuselage Design" - satisfies -> "MAUS-FD1"
 
 ```
