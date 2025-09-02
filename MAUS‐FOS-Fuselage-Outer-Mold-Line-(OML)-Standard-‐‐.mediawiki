@@ -61,7 +61,7 @@ functionalRequirement Modularity8 {
 functionalRequirement Modularity {
 }
 
-physicalRequirement "MAUS-FOS" {
+physicalRequirement "MAUS-FOS":::"MAUS-FOS" {
     text: "The MAUS Fuselage Outer Mold Line Standard"
 }
 
@@ -119,5 +119,8 @@ Assembly - contains -> Assembly1
 "MAUS-FD1" - refines -> Assembly
 
 "Fuselage Design" - satisfies -> "MAUS-FD1"
+
+classDef "MAUS-FOS" fill:#f96,stroke:#333,stroke-width:4px
+classDef "MAUS-FD1" fill:#ffa,stroke:#000
 
 ```
