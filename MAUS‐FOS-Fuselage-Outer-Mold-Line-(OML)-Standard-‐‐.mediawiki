@@ -29,14 +29,17 @@ direction BT
 
 requirement MAUS-FOS {
     id: 1
+    text: the test text.
 }
 
 requirement Modularity {
     id: 2
+    text: the test text.
 }
 
 element FuselageDesign {
     id: 3
+    text: the test text.
 }
 
 MAUS-FOS - satisfies -> Modularity
