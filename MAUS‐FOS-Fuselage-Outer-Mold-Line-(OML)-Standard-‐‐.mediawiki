@@ -90,13 +90,14 @@ element "Fuselage Design" {
     type: "An example design for an aircraft fuselage"
 }
 
-Modularity - refines -> Modularity1
-Modularity - refines -> Modularity2
-Modularity - refines -> Modularity3
-Modularity - refines -> Modularity4
-Modularity - refines -> Modularity5
-Modularity - refines -> Modularity6
-Modularity - refines -> Modularity7
+Modularity - contains -> Modularity1
+Modularity - contains -> Modularity2
+Modularity - contains -> Modularity3
+Modularity - contains -> Modularity4
+Modularity - contains -> Modularity5
+Modularity - contains -> Modularity6
+Modularity - contains -> Modularity7
+Modularity - contains -> Modularity8
 
 "MAUS-FOS" - refines -> Modularity
 
