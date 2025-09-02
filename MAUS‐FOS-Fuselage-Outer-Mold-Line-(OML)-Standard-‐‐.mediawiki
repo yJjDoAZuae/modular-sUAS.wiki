@@ -39,7 +39,7 @@ physicalRequirement "MAUS-FD1" {
 }
 
 element "Fuselage Design" {
-    text: "An example design for an aircraft fuselage"
+    type: "An example design for an aircraft fuselage"
 }
 
 "MAUS-FOS" - refines -> Modularity
