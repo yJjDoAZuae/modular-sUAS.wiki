@@ -33,10 +33,10 @@ requirement modularity {
     verifymethod: test
 }
 
-element test_entity {
-    type: simulation
+requirement MAUS-FOS {
+    id: 2
 }
 
-test_entity - satisfies -> modularity
+MAUS-FOS - satisfies -> modularity
 
 ```
