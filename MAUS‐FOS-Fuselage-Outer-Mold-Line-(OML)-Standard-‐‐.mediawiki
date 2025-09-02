@@ -27,17 +27,14 @@ requirementDiagram
 direction BT
 
 functionalRequirement Modularity {
-    id: 1
     text: "Provide a minimally constraining physical interface specification which allows modular interchange of fuselage sections without unnecessary impact on other elements of the fuselage structure or configuration."
 }
 
 physicalRequirement "MAUS-FOS" {
-    id: 2
     text: The MAUS Fuselage Outer Mold Line Standard
 }
 
 physicalRequirement "MAUS-FD1" {
-    id: 3
     text: The MAUS mostly printable fuselage design system
 }
 
