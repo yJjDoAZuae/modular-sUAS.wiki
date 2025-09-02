@@ -26,14 +26,14 @@ requirementDiagram
 
 direction BT
 
-requirement modularity {
+functionalRequirement modularity {
     id: 1
     text: the test text.
     risk: high
     verifymethod: test
 }
 
-requirement MAUS-FOS {
+physicalRequirement MAUSFOS {
     id: 2
     text: the test text.
     risk: high
@@ -44,7 +44,7 @@ element end {
     type: "test suite"
 }
 
-MAUS-FOS - refines -> modularity
+MAUSFOS - refines -> modularity
 end - satisfies -> MAUS-FOS
 
 ```
