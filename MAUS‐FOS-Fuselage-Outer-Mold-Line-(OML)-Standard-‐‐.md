@@ -23,6 +23,8 @@
 ```mermaid
  requirementDiagram
 
+direction BT
+
     requirement test_req {
     id: 1
     text: the test text.
