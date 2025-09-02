@@ -26,16 +26,17 @@ requirementDiagram
 
 direction BT
 
-requirement MAUS-FOS {
+requirement test_req {
     id: 1
     text: the test text.
+    risk: high
+    verifymethod: test
 }
 
-requirement Modularity {
-    id: 2
-    text: the test text.
+element test_entity {
+    type: simulation
 }
 
-MAUS-FOS - satisfies -> Modularity
+test_entity - satisfies -> test_req
 
 ```
