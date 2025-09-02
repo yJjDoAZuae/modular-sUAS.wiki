@@ -18,7 +18,7 @@
 
 # Relationship between the Fuselage OML Standard and compliant designs
 
-[add diagram of requirement tracing relationship]
+<TODO: add diagram of requirement tracing relationship>
 
 ```mermaid
 
