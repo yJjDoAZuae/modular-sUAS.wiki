@@ -46,6 +46,19 @@ physicalRequirement "MAUS-FOS" {
     text: "The MAUS Fuselage Outer Mold Line Standard"
 }
 
+
+functionalRequirement Printability1 {
+    text: "Printable using FDM technology"
+}
+
+functionalRequirement Printability2 {
+    text: "Layer orientation aligned to structural performance needs"
+}
+
+functionalRequirement Printability3 {
+    text: "Printable without support material"
+}
+
 physicalRequirement "MAUS-FD1" {
     text: "The MAUS mostly printable fuselage design system, revision 1"
 }
@@ -59,6 +72,10 @@ element "Fuselage Design" {
 "MAUS-FOS" - refines -> Modularity3
 "MAUS-FOS" - refines -> Modularity4
 "MAUS-FD1" - refines -> "MAUS-FOS"
+"MAUS-FD1" - refines -> Printability1
+"MAUS-FD1" - refines -> Printability2
+"MAUS-FD1" - refines -> Printability3
+
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
 ```
