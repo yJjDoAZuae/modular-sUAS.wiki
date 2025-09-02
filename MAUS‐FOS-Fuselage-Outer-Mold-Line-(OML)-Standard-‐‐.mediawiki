@@ -37,6 +37,6 @@ requirement MAUS-FOS {
     id: 2
 }
 
-MAUS-FOS - satisfies -> modularity
+MAUS-FOS - allocates -> modularity
 
 ```
