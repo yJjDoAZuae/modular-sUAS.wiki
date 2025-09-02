@@ -54,6 +54,10 @@ functionalRequirement Modularity7 {
     text: "OML uses a constant cross section to allow longitudinal relocation of external components such as wings"
 }
 
+functionalRequirement Modularity8 {
+    text: "OML uses standardized dimensions to allow commonality between implementations"
+}
+
 functionalRequirement Modularity {
 }
 
