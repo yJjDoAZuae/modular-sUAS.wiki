@@ -20,7 +20,6 @@
 
 <i> TODO: add diagram of requirement tracing relationships </i>
 
-
 ```mermaid
 
 requirementDiagram
@@ -36,7 +35,6 @@ requirement Modularity {
     id: 2
     text: the test text.
 }
-
 
 MAUS-FOS - satisfies -> Modularity
 
