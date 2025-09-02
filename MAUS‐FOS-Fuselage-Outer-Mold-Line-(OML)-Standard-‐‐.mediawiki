@@ -43,6 +43,5 @@ element FuselageDesign {
 }
 
 MAUS-FOS - satisfies -> Modularity
-FuselageDesign - satisfies -> MAUS-FOS
 
 ```
