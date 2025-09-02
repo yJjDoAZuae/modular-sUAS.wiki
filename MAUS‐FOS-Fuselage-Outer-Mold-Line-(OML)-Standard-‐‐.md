@@ -2,7 +2,7 @@
 
 # Cross-Section Shape
 
-dimensioned diagram of the 1U cross section
+_dimensioned diagram of the 1U cross section_
 
 # Structural Features
 
