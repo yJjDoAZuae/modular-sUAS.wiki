@@ -24,7 +24,7 @@
 
 requirementDiagram
 
-direction BT
+direction RL
 
 functionalRequirement Modularity1:::MAUSFOS {
     text: "Minimally constraining physical interface"
