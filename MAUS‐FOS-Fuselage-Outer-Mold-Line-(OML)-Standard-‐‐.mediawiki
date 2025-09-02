@@ -78,8 +78,13 @@ functionalRequirement Printability3 {
     text: "Printable without support material"
 }
 
+functionalRequirement Printability {
+}
+
 functionalRequirement Assembly1 {
     text: "Components are self-aligning during assembly"
+}
+functionalRequirement Assembly {
 }
 
 physicalRequirement "MAUS-FD1" {
@@ -103,11 +108,15 @@ Modularity - contains -> Modularity8
 
 "MAUS-FD1" - refines -> "MAUS-FOS"
 
-"MAUS-FD1" - refines -> Printability1
-"MAUS-FD1" - refines -> Printability2
-"MAUS-FD1" - refines -> Printability3
+Printability - contains -> Printability1
+Printability - contains -> Printability2
+Printability - contains -> Printability3
 
-"MAUS-FD1" - refines -> Assembly1
+"MAUS-FD1" - refines -> Printability
+
+Assembly - contains -> Assembly1
+
+"MAUS-FD1" - refines -> Assembly
 
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
