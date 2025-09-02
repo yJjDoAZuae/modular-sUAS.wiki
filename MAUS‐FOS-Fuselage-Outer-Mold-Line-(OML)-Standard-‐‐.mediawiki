@@ -45,7 +45,7 @@ element "Fuselage Design" {
     type: "An example design for an aircraft fuselage"
 }
 
-"MAUS-FOS" - refines -> modularity
+"MAUS-FOS" - refines -> Modularity
 "MAUS-FD1" - refines -> "MAUS-FOS"
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
