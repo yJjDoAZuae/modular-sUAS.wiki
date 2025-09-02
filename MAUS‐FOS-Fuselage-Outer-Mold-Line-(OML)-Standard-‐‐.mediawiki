@@ -120,7 +120,7 @@ Assembly - contains -> Assembly1
 
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
-classDef MAUSFOS  fill:#fcb,stroke:#fff,stroke-width:4px
+classDef MAUSFOS  fill:#fcb,stroke:#000,stroke-width:10px
 classDef MAUSFD1  fill:#ffb,stroke:#000,stroke-width:4px
 classDef FuseDes  fill:#bff,stroke:#000,stroke-width:4px
 
