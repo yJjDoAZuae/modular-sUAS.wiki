@@ -45,6 +45,6 @@ element end {
 }
 
 MAUSFOS - refines -> modularity
-end - satisfies -> MAUS-FOS
+end - satisfies -> MAUSFOS
 
 ```
