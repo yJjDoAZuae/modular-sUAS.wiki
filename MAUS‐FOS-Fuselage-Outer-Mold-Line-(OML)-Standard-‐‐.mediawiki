@@ -33,10 +33,10 @@ requirement MAUS-FOS {
 requirement Modularity {
 }
 
-element Fuselage Design {
+element FuselageDesign {
 }
 
 MAUS-FOS - satisfies -> Modularity
-Fuselage Design - satisfies -> MAUS-FOS
+FuselageDesign - satisfies -> MAUS-FOS
 
 ```
