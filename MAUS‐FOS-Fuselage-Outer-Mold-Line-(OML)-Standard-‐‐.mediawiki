@@ -37,6 +37,9 @@ requirement MAUS-FOS {
     id: 2
 }
 
+element end {
+}
+
 MAUS-FOS - refines -> modularity
 
 ```
