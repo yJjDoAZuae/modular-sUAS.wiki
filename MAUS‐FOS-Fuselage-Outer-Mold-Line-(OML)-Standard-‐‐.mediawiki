@@ -33,7 +33,7 @@ functionalRequirement modularity {
     verifymethod: test
 }
 
-physicalRequirement "MAUSFOS" {
+physicalRequirement "MAUS-FOS" {
     id: 2
     text: the test text.
     risk: high
@@ -44,7 +44,7 @@ element end {
     type: "test suite"
 }
 
-MAUSFOS - refines -> modularity
-end - satisfies -> MAUSFOS
+"MAUS-FOS" - refines -> modularity
+end - satisfies -> "MAUS-FOS"
 
 ```
