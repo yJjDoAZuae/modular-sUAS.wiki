@@ -26,8 +26,20 @@ requirementDiagram
 
 direction BT
 
-functionalRequirement Modularity {
-    text: "Provide a minimally constraining physical interface specification which allows modular interchange of fuselage sections without unnecessary impact on other elements of the fuselage structure or configuration."
+functionalRequirement Modularity1 {
+    text: "Minimally constraining physical interface"
+}
+
+functionalRequirement Modularity2 {
+    text: "Allow interchange of fuselage sections"
+}
+
+functionalRequirement Modularity3 {
+    text: "Allow re-ordering of fuselage sections"
+}
+
+functionalRequirement Modularity4 {
+    text: "Interchange or re-ordering of fuselage sections does not affect fuselage structure"
 }
 
 physicalRequirement "MAUS-FOS" {
@@ -42,7 +54,10 @@ element "Fuselage Design" {
     type: "An example design for an aircraft fuselage"
 }
 
-"MAUS-FOS" - refines -> Modularity
+"MAUS-FOS" - refines -> Modularity1
+"MAUS-FOS" - refines -> Modularity2
+"MAUS-FOS" - refines -> Modularity3
+"MAUS-FOS" - refines -> Modularity4
 "MAUS-FD1" - refines -> "MAUS-FOS"
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
