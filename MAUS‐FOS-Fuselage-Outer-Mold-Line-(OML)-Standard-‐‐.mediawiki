@@ -38,8 +38,10 @@ requirement MAUS-FOS {
 }
 
 element end {
+    type: "test suite"
 }
 
 MAUS-FOS - refines -> modularity
+end - satisfies -> MAUS-FOS
 
 ```
