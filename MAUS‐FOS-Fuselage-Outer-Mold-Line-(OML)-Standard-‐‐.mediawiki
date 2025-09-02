@@ -37,10 +37,6 @@ requirement Modularity {
     text: the test text.
 }
 
-element FuselageDesign {
-    id: 3
-    text: the test text.
-}
 
 MAUS-FOS - satisfies -> Modularity
 
