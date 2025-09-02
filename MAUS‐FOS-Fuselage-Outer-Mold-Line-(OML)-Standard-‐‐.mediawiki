@@ -35,7 +35,7 @@ physicalRequirement "MAUS-FOS" {
 }
 
 physicalRequirement "MAUS-FD1" {
-    text: The MAUS mostly printable fuselage design system
+    text: The MAUS mostly printable fuselage design system, revision 1
 }
 
 element "Fuselage Design" {
