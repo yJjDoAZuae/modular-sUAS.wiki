@@ -28,7 +28,7 @@ direction BT
 
 functionalRequirement Modularity {
     id: 1
-    text: Provide a minimally constraining physical interface specification which allows modular interchange of fuselage sections without unnecessary impact on other elements of the fuselage structure or configuration.
+    text: "Provide a minimally constraining physical interface specification which allows modular interchange of fuselage sections without unnecessary impact on other elements of the fuselage structure or configuration."
 }
 
 physicalRequirement "MAUS-FOS" {
