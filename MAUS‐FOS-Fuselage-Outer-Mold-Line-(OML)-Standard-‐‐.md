@@ -34,6 +34,6 @@
     type: simulation
     }
 
-    test_entity - satisfies -> test_req
+    test_entity - satisfies <- test_req
 
 ```
