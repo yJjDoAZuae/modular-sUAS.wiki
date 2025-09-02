@@ -31,11 +31,11 @@ functionalRequirement Modularity {
 }
 
 physicalRequirement "MAUS-FOS" {
-    text: The MAUS Fuselage Outer Mold Line Standard
+    text: "The MAUS Fuselage Outer Mold Line Standard"
 }
 
 physicalRequirement "MAUS-FD1" {
-    text: The MAUS mostly printable fuselage design system, revision 1
+    text: "The MAUS mostly printable fuselage design system, revision 1"
 }
 
 element "Fuselage Design" {
