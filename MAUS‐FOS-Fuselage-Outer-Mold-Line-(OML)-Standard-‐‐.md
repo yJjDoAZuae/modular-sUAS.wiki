@@ -7,9 +7,11 @@ Note that the FOS standard is intended to apply to any potential structural desi
 The OML is intended to be as geometrically simple as possible while achieving reasonable cross-flow drag efficiency.  The choice this tradeoff is subjective in nature, but is intended to serve a large set of use cases.  The OML interface provides for longitudinal strength members and fasteners, the outer perimeter shape, and the unit length, but defines no other features.
 
 ### Allow interchange and re-ordering of fuselage sections. Interchange or re-ordering of fuselage sections does not affect fuselage structure.
-The OML uses a constant
+The OML uses repeating units of structural sections to allow free interchange and re-ordering of sections.  Structural implementations should provide for commonality of fasteners at the bulkheads to allow for modularity.  A cross section with rotational symmetry allows for rotation of the sections and the integrated systems within them.
 
 ### OML provides flat exterior panels for system integration
+Integrated systems such as cameras, radios, batteries, etc generally either have rectilinear prismatic shapes themselves, or are easily accommodated by a rectilinear enclosing volume.  Providing a cross section that is nearly square in cross section maximizes flexibility of the interior volume.
+
 ### OML provides simple exterior shape for wing interface
 ### OML uses a constant cross section to allow longitudinal relocation of external components such as wings
 ### OML uses standardized dimensions to allow commonality between implementations
