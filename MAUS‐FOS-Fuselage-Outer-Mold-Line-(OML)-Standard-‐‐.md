@@ -1,5 +1,18 @@
 # Objectives
 
+Note that the FOS standard is intended to apply to any potential structural design system.  The FD1 system is only one of many possible structural implementations that comply with the FOS standard.
+
+## Modularity
+### Minimally constraining physical interface
+### Allow interchange of fuselage sections
+### Allow re-ordering of fuselage sections
+### Interchange or re-ordering of fuselage sections does not affect fuselage structure
+### OML provides flat exterior panels for system integration
+### OML provides simple exterior shape for wing interface
+### OML uses a constant cross section to allow longitudinal relocation of external components such as wings
+### OML uses standardized dimensions to allow commonality between implementations
+
+
 # Cross-Section Shape
 
 _dimensioned diagram of the 1U cross section_
