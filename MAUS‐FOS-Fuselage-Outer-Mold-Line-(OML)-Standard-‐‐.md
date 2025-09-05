@@ -4,9 +4,11 @@ Note that the FOS standard is intended to apply to any potential structural desi
 
 ## Modularity
 ### Minimally constraining physical interface
-### Allow interchange of fuselage sections
-### Allow re-ordering of fuselage sections
-### Interchange or re-ordering of fuselage sections does not affect fuselage structure
+The OML is intended to be as geometrically simple as possible while achieving reasonable cross-flow drag efficiency.  The choice this tradeoff is subjective in nature, but is intended to serve a large set of use cases.  The OML interface provides for longitudinal strength members and fasteners, the outer perimeter shape, and the unit length, but defines no other features.
+
+### Allow interchange and re-ordering of fuselage sections. Interchange or re-ordering of fuselage sections does not affect fuselage structure.
+The OML uses a constant
+
 ### OML provides flat exterior panels for system integration
 ### OML provides simple exterior shape for wing interface
 ### OML uses a constant cross section to allow longitudinal relocation of external components such as wings
@@ -31,7 +33,7 @@ Note: dimensional tolerances are considered application dependent and therefore 
 
 ## The length dimension multiple (FX)
 
-# Relationship between the Fuselage OML Standard and compliant designs
+# Requirement tracing between the Fuselage OML Standard, the FD1 Structural System, and compliant designs
 
 <i> TODO: add diagram of requirement tracing relationships </i>
 
