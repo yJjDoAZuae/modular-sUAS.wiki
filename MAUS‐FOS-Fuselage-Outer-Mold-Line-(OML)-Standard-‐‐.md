@@ -23,17 +23,17 @@ _dimensioned diagram of the 1U cross section_
 
 Note: dimensional tolerances are considered application dependent and therefore are not included in the standard
 
-# Structural Features
+## Structural Features
 
-## Longerons
+### Longerons
 
-## Bulkhead Fasteners
+### Bulkhead Fasteners
 
-# Dimensions
+## Dimensions
 
-## The cross section dimension multiple (U)
+### The cross section dimension multiple (U)
 
-## The length dimension multiple (FX)
+### The length dimension multiple (FX)
 
 # Requirement tracing between the Fuselage OML Standard, the FD1 Structural System, and compliant designs
 
