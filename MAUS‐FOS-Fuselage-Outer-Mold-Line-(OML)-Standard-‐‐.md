@@ -1,8 +1,8 @@
-# 1. Objectives
+# Objectives
 
 Note that the FOS standard is intended to apply to any potential structural design system.  The FD1 system is only one of many possible structural implementations that comply with the FOS standard.
 
-## 1. Modularity
+## 1.1. Modularity
 ### Minimally constraining physical interface
 The OML is intended to be as geometrically simple as possible while achieving reasonable cross-flow drag efficiency.  The choice this tradeoff is subjective in nature, but is intended to serve a large set of use cases.  The OML interface provides for longitudinal strength members and fasteners, the outer perimeter shape, and the unit length, but defines no other features.
 
