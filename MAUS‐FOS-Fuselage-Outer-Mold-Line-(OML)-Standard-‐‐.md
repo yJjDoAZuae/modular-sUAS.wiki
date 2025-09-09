@@ -1,4 +1,4 @@
-# Objectives
+# 1. Objectives
 
 Note that the FOS standard is intended to apply to any potential structural design system.  The FD1 system is only one of many possible structural implementations that comply with the FOS standard.
 
