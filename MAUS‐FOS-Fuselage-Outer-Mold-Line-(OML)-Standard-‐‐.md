@@ -16,7 +16,7 @@ Integrated systems such as cameras, radios, batteries, etc generally either have
 ### Provide a geometrically simple exterior shape for wing interface
 #### Use a constant cross section
 ### Facilitate commonality between implementations
-#### Use standardized dimensions
+#### Use standardized dimension ratios within the cross section
 #### Dimensions use a discrete set of multiples in cross section and longitudinal scaling 
 
 
@@ -52,37 +52,51 @@ requirementDiagram
 
 direction RL
 
-functionalRequirement Modularity1:::MAUSFOS {
+functionalRequirement Modularity1.1:::MAUSFOS {
     text: "Minimally constraining physical interface"
 }
 
-functionalRequirement Modularity2:::MAUSFOS {
+functionalRequirement Modularity1.2:::MAUSFOS {
     text: "Allow interchange of fuselage sections"
 }
 
-functionalRequirement Modularity3:::MAUSFOS {
+functionalRequirement Modularity1.3:::MAUSFOS {
     text: "Allow re-ordering of fuselage sections"
 }
 
-functionalRequirement Modularity4:::MAUSFOS {
+functionalRequirement Modularity1.4:::MAUSFOS {
     text: "Interchange or re-ordering of fuselage sections does not affect fuselage structure"
 }
 
-functionalRequirement Modularity5:::MAUSFOS {
+functionalRequirement Modularity1.5:::MAUSFOS {
     text: "OML provides flat exterior panels for system integration"
 }
 
-functionalRequirement Modularity6:::MAUSFOS {
-    text: "OML provides simple exterior shape for wing interface"
+functionalRequirement Modularity1.6:::MAUSFOS {
+    text: "OML allows longitudinal relocation of external components such as wings"
 }
 
-functionalRequirement Modularity7:::MAUSFOS {
-    text: "OML uses a constant cross section to allow longitudinal relocation of external components such as wings"
+functionalRequirement Modularity1.7:::MAUSFOS {
+    text: "OML provides a geometrically simple exterior shape for wing interface"
 }
 
-functionalRequirement Modularity8:::MAUSFOS {
-    text: "OML uses standardized dimensions to allow commonality between implementations"
+functionalRequirement Modularity1.8:::MAUSFOS {
+    text: "OML facilitates commonality between implementations"
 }
+
+
+functionalRequirement Modularity2.1:::MAUSFOS {
+    text: "OML uses a constant cross section"
+}
+
+functionalRequirement Modularity2.2:::MAUSFOS {
+    text: "OML uses standardized dimension ratios within the cross section"
+}
+
+functionalRequirement Modularity2.2:::MAUSFOS {
+    text: "OML dimensions use a discrete set of multiples in cross section and longitudinal scaling"
+}
+
 
 functionalRequirement Modularity:::MAUSFOS {
 }
