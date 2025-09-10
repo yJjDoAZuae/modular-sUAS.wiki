@@ -69,34 +69,33 @@ functionalRequirement Modularity1.4:::MAUSFOS {
 }
 
 functionalRequirement Modularity1.5:::MAUSFOS {
-    text: "OML provides flat exterior panels for system integration"
+    text: "Provides flat exterior panels for system integration"
 }
 
 functionalRequirement Modularity1.6:::MAUSFOS {
-    text: "OML allows longitudinal relocation of external components such as wings"
+    text: "Allows longitudinal relocation of external components such as wings"
 }
 
 functionalRequirement Modularity1.7:::MAUSFOS {
-    text: "OML provides a geometrically simple exterior shape for wing interface"
+    text: "Provides a geometrically simple exterior shape for wing interface"
 }
 
 functionalRequirement Modularity1.8:::MAUSFOS {
-    text: "OML facilitates commonality between implementations"
+    text: "Facilitates commonality between implementations"
 }
 
 
 functionalRequirement Modularity2.1:::MAUSFOS {
-    text: "OML uses a constant cross section"
+    text: "Uses a constant cross section"
 }
 
 functionalRequirement Modularity2.2:::MAUSFOS {
-    text: "OML uses standardized dimension ratios within the cross section"
+    text: "Uses standardized dimension ratios within the cross section"
 }
 
 functionalRequirement Modularity2.3:::MAUSFOS {
-    text: "OML dimensions use a discrete set of multiples in cross section and longitudinal scaling"
+    text: "Use a discrete set of dimension multiples in cross section and longitudinal scaling"
 }
-
 
 functionalRequirement Modularity:::MAUSFOS {
 }
