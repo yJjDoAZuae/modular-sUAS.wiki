@@ -134,6 +134,9 @@ element "Fuselage Design":::FuseDes {
     type: "An example design for an aircraft fuselage"
 }
 
+Modularity2.1 - refines -> Modularity1.2
+Modularity2.1 - refines -> Modularity1.3
+Modularity2.1 - refines -> Modularity1.4
 
 Modularity2.1 - refines -> Modularity1.6
 Modularity2.1 - refines -> Modularity1.7
