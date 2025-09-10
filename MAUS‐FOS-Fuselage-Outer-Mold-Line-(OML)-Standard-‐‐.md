@@ -166,7 +166,7 @@ Printability - contains -> Printability1
 Printability - contains -> Printability2
 Printability - contains -> Printability3
 
-"MAUS-FD1" - refines -> Printability
+"MAUS-FD1" - contains -> Printability
 
 Assembly - contains -> Assembly1
 
