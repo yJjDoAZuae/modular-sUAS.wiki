@@ -93,7 +93,7 @@ functionalRequirement Modularity2.2:::MAUSFOS {
     text: "OML uses standardized dimension ratios within the cross section"
 }
 
-functionalRequirement Modularity2.2:::MAUSFOS {
+functionalRequirement Modularity2.3:::MAUSFOS {
     text: "OML dimensions use a discrete set of multiples in cross section and longitudinal scaling"
 }
 
@@ -143,6 +143,14 @@ Modularity - contains -> Modularity1.5
 Modularity - contains -> Modularity1.6
 Modularity - contains -> Modularity1.7
 Modularity - contains -> Modularity1.8
+
+Modularity2.1 - refines -> Modularity1.6
+Modularity2.1 - refines -> Modularity1.7
+Modularity2.1 - refines -> Modularity1.8
+
+Modularity - contains -> Modularity2.1
+Modularity - contains -> Modularity2.2
+Modularity - contains -> Modularity2.3
 
 "MAUS-FOS" - refines -> Modularity
 
