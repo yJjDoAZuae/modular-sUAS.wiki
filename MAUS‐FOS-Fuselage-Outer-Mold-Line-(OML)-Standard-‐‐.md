@@ -1,3 +1,5 @@
+![image of the OML standard](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/MAUS-FOS_OML.png)
+
 # Objectives
 
 Note that the FOS standard is intended to apply to any potential structural design system.  The FD1 system is only one of many possible structural implementations that comply with the FOS standard.
