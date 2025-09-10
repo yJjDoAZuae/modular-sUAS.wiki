@@ -30,9 +30,11 @@ Note: dimensional tolerances are considered application dependent and therefore 
 
 ### Longerons
 
+Longerons use U scaling of radius, with the presumption that larger U values will use tube longerons and smaller U values will use solid rod longerons.
+
 ### Bulkhead Fasteners
 
-Use approximate U scaling based on cross sectional area of fasteners, rounded to common metric fastener diameters.
+Bulkhead fasteners use approximate U scaling based on the cross sectional area of the fasteners, rounded to common metric fastener diameters.
 
 ## Dimensions
 
