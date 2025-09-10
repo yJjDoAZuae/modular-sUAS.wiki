@@ -135,14 +135,14 @@ element "Fuselage Design":::FuseDes {
     type: "An example design for an aircraft fuselage"
 }
 
-Modularity - contains -> Modularity1
-Modularity - contains -> Modularity2
-Modularity - contains -> Modularity3
-Modularity - contains -> Modularity4
-Modularity - contains -> Modularity5
-Modularity - contains -> Modularity6
-Modularity - contains -> Modularity7
-Modularity - contains -> Modularity8
+Modularity - contains -> Modularity1.1
+Modularity - contains -> Modularity1.2
+Modularity - contains -> Modularity1.3
+Modularity - contains -> Modularity1.4
+Modularity - contains -> Modularity1.5
+Modularity - contains -> Modularity1.6
+Modularity - contains -> Modularity1.7
+Modularity - contains -> Modularity1.8
 
 "MAUS-FOS" - refines -> Modularity
 
