@@ -99,10 +99,14 @@ functionalRequirement Modularity2.1:::MAUSFOS {
 }
 
 functionalRequirement Modularity2.2:::MAUSFOS {
-    text: "Use standardized dimension ratios within the cross section"
+    text: "Use a rotationally symmetric cross section"
 }
 
 functionalRequirement Modularity2.3:::MAUSFOS {
+    text: "Use standardized dimension ratios within the cross section"
+}
+
+functionalRequirement Modularity2.4:::MAUSFOS {
     text: "Use a discrete set of dimension multiples in cross section and longitudinal scaling"
 }
 
@@ -151,11 +155,13 @@ Modularity2.1 - refines -> Modularity1.7
 Modularity2.1 - refines -> Modularity1.8
 Modularity2.1 - refines -> Modularity1.9
 
-Modularity2.2 - refines -> Modularity1.9
+Modularity2.2 - refines -> Modularity1.6
 
-Modularity2.3 - refines -> Modularity1.7
-Modularity2.3 - refines -> Modularity1.8
 Modularity2.3 - refines -> Modularity1.9
+
+Modularity2.4 - refines -> Modularity1.7
+Modularity2.4 - refines -> Modularity1.8
+Modularity2.4 - refines -> Modularity1.9
 
 Modularity - contains -> Modularity1.1
 Modularity - contains -> Modularity1.2
