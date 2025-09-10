@@ -15,7 +15,7 @@ Integrated systems such as cameras, radios, batteries, etc generally either have
 ### Allow longitudinal relocation of external components such as wings
 ### Provide a simple exterior shape for wing interface
 #### OML uses a constant cross section
-### Allow commonality between implementations
+### Facilitate commonality between implementations
 #### Use standardized dimensions
 #### Dimensions use a discrete set of multiples in cross section and longitudinal scaling 
 
