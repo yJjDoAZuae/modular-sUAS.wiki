@@ -148,6 +148,11 @@ Modularity2.1 - refines -> Modularity1.6
 Modularity2.1 - refines -> Modularity1.7
 Modularity2.1 - refines -> Modularity1.8
 
+
+Modularity2.3 - refines -> Modularity1.6
+Modularity2.3 - refines -> Modularity1.7
+Modularity2.3 - refines -> Modularity1.8
+
 Modularity - contains -> Modularity2.1
 Modularity - contains -> Modularity2.2
 Modularity - contains -> Modularity2.3
