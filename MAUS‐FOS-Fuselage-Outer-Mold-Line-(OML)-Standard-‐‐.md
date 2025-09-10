@@ -32,6 +32,8 @@ Note: dimensional tolerances are considered application dependent and therefore 
 
 ### Bulkhead Fasteners
 
+Use approximate U scaling based on cross sectional area of fasteners, rounded to common metric fastener diameters.
+
 ## Dimensions
 
 ### The cross section dimension multiple (U)
