@@ -12,9 +12,12 @@ The OML uses repeating units of structural sections to allow free interchange an
 ### OML provides flat exterior panels for system integration
 Integrated systems such as cameras, radios, batteries, etc generally either have rectilinear prismatic shapes themselves, or are easily accommodated by a rectilinear enclosing volume.  Providing a cross section that is nearly square in cross section maximizes flexibility of the interior volume.  Flat panels are simple to design and manufacture, simple to mount components to, can be implemented as a modular unit themselves, and provide design decoupling between the attached components, their mounting system, and other integrated systems within the fuselage.
 
-### OML provides simple exterior shape for wing interface
-### OML uses a constant cross section to allow longitudinal relocation of external components such as wings
-### OML uses standardized dimensions to allow commonality between implementations
+### Allow longitudinal relocation of external components such as wings
+### Provide a simple exterior shape for wing interface
+#### OML uses a constant cross section
+### Allow commonality between implementations
+#### Use standardized dimensions
+#### Dimensions use a discrete set of multiples in cross section and longitudinal scaling 
 
 
 # Cross-Section Shape
