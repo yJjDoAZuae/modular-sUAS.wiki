@@ -12,7 +12,7 @@ The OML is intended to be as geometrically simple as possible while achieving re
 The OML uses repeating units of structural sections to allow free interchange and re-ordering of sections.  Structural implementations should provide for commonality of fasteners at the bulkheads to allow for modularity.
 
 ### Allow rotation of fuselage sections about the longitudinal axis
-A cross section with rotational symmetry allows for rotation of the sections and the integrated systems within them.
+A cross section with rotational symmetry allows for rotation of the sections and the integrated systems within them without modification of structure or design dependency relationships with other fuselage sections or external components.
 
 ### Provide flat exterior panels for system integration
 Integrated systems such as cameras, radios, batteries, etc generally either have rectilinear prismatic shapes themselves, or are easily accommodated by a rectilinear enclosing volume.  Providing a cross section that is nearly square in cross section maximizes flexibility of the interior volume.  Flat panels are simple to design and manufacture, simple to mount components to, can be implemented as a modular unit themselves, and provide design decoupling between the attached components, their mounting system, and other integrated systems within the fuselage.
