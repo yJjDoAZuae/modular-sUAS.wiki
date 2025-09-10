@@ -160,7 +160,7 @@ Modularity - contains -> Modularity2.3
 
 "MAUS-FOS" - contains -> Modularity
 
-"MAUS-FD1" - refines -> "MAUS-FOS"
+"MAUS-FD1" - satisfies -> "MAUS-FOS"
 
 Printability - contains -> Printability1
 Printability - contains -> Printability2
@@ -170,7 +170,7 @@ Printability - contains -> Printability3
 
 Assembly - contains -> Assembly1
 
-"MAUS-FD1" - refines -> Assembly
+"MAUS-FD1" - contains -> Assembly
 
 "Fuselage Design" - satisfies -> "MAUS-FD1"
 
