@@ -69,28 +69,28 @@ functionalRequirement Modularity1.4:::MAUSFOS {
 }
 
 functionalRequirement Modularity1.5:::MAUSFOS {
-    text: "Provides flat exterior panels for system integration"
+    text: "Provide flat exterior panels for system integration"
 }
 
 functionalRequirement Modularity1.6:::MAUSFOS {
-    text: "Allows longitudinal relocation of external components such as wings"
+    text: "Allow longitudinal relocation of external components such as wings"
 }
 
 functionalRequirement Modularity1.7:::MAUSFOS {
-    text: "Provides a geometrically simple exterior shape for wing interface"
+    text: "Provide a geometrically simple exterior shape for wing interface"
 }
 
 functionalRequirement Modularity1.8:::MAUSFOS {
-    text: "Facilitates commonality between implementations"
+    text: "Facilitate commonality between implementations"
 }
 
 
 functionalRequirement Modularity2.1:::MAUSFOS {
-    text: "Uses a constant cross section"
+    text: "Use a constant cross section"
 }
 
 functionalRequirement Modularity2.2:::MAUSFOS {
-    text: "Uses standardized dimension ratios within the cross section"
+    text: "Use standardized dimension ratios within the cross section"
 }
 
 functionalRequirement Modularity2.3:::MAUSFOS {
