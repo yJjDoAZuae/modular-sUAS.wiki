@@ -9,7 +9,10 @@ Note that the FOS standard is intended to apply to any potential structural desi
 The OML is intended to be as geometrically simple as possible while achieving reasonable cross-flow drag efficiency.  The choice this tradeoff is subjective in nature, but is intended to serve a large set of use cases.  The OML interface provides for longitudinal strength members and fasteners, the outer perimeter shape, and the unit length, but defines no other features.
 
 ### Allow interchange and re-ordering of fuselage sections. Interchange or re-ordering of fuselage sections does not affect fuselage structure.
-The OML uses repeating units of structural sections to allow free interchange and re-ordering of sections.  Structural implementations should provide for commonality of fasteners at the bulkheads to allow for modularity.  A cross section with rotational symmetry allows for rotation of the sections and the integrated systems within them.
+The OML uses repeating units of structural sections to allow free interchange and re-ordering of sections.  Structural implementations should provide for commonality of fasteners at the bulkheads to allow for modularity.
+
+### Allow rotation of fuselage sections about the longitudinal axis
+A cross section with rotational symmetry allows for rotation of the sections and the integrated systems within them.
 
 ### Provide flat exterior panels for system integration
 Integrated systems such as cameras, radios, batteries, etc generally either have rectilinear prismatic shapes themselves, or are easily accommodated by a rectilinear enclosing volume.  Providing a cross section that is nearly square in cross section maximizes flexibility of the interior volume.  Flat panels are simple to design and manufacture, simple to mount components to, can be implemented as a modular unit themselves, and provide design decoupling between the attached components, their mounting system, and other integrated systems within the fuselage.
@@ -71,18 +74,22 @@ functionalRequirement Modularity1.4:::MAUSFOS {
 }
 
 functionalRequirement Modularity1.5:::MAUSFOS {
-    text: "Provide flat exterior panels for system integration"
+    text: "Allow rotation of fuselage sections about the longitudinal axis"
 }
 
 functionalRequirement Modularity1.6:::MAUSFOS {
-    text: "Allow longitudinal relocation of external components such as wings"
+    text: "Provide flat exterior panels for system integration"
 }
 
 functionalRequirement Modularity1.7:::MAUSFOS {
-    text: "Provide a geometrically simple exterior shape for wing interface"
+    text: "Allow longitudinal relocation of external components such as wings"
 }
 
 functionalRequirement Modularity1.8:::MAUSFOS {
+    text: "Provide a geometrically simple exterior shape for wing interface"
+}
+
+functionalRequirement Modularity1.9:::MAUSFOS {
     text: "Facilitate commonality between implementations"
 }
 
@@ -140,15 +147,15 @@ Modularity2.1 - refines -> Modularity1.2
 Modularity2.1 - refines -> Modularity1.3
 Modularity2.1 - refines -> Modularity1.4
 
-Modularity2.1 - refines -> Modularity1.6
 Modularity2.1 - refines -> Modularity1.7
 Modularity2.1 - refines -> Modularity1.8
+Modularity2.1 - refines -> Modularity1.9
 
-Modularity2.2 - refines -> Modularity1.8
+Modularity2.2 - refines -> Modularity1.9
 
-Modularity2.3 - refines -> Modularity1.6
 Modularity2.3 - refines -> Modularity1.7
 Modularity2.3 - refines -> Modularity1.8
+Modularity2.3 - refines -> Modularity1.9
 
 Modularity - contains -> Modularity1.1
 Modularity - contains -> Modularity1.2
