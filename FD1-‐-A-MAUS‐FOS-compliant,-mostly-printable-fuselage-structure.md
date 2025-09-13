@@ -1,3 +1,5 @@
+![exploded diagram of the fuselage structural design with nose and tail fairings](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/fuse_splode.png)
+
 # Structural Architecture Definition
 
 ## Major Components
