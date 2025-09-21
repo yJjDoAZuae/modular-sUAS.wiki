@@ -15,6 +15,7 @@
 ![interconnect bulkhead example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__imperial_panel_3_16in__bulkhead_interconnect.png)
 
 ### Tail Boom Bulkhead
+![tail boom bulkhead example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__imperial_panel_3_16in__boom_bulkhead_offset_single.png)
 
 ### Cowl Bulkhead
 
@@ -28,4 +29,10 @@
 
 ## Nose
 
+![nose cowl example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__nose_cowl.png)
+![nose nose example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__nose_nose.png)
+![nose plate example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__nose_plate.png)
+
+
 ## Tail
+![tail cowl example](https://github.com/yJjDoAZuae/modular-sUAS/blob/main/doc/wiki/fd1/media/U_1.0__tail.png)
