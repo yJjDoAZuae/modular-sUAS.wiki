@@ -13,8 +13,8 @@ Optimization of aerodynamic efficiency is a secondary concern.  In many small UA
 # Inspiration from other modular architecture standards
 
 ## Cubesat
-[Cubesat information](https://www.cubesat.org/cubesatinfo)
-[Cubesat drawings](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/621941d8e53eb916a609611d/1645822427304/CDS+Rev14_1+Drawings.pdf)
+[Cubesat information](https://www.cubesat.org/cubesatinfo) \
+[Cubesat drawings](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/621941d8e53eb916a609611d/1645822427304/CDS+Rev14_1+Drawings.pdf) \
 [Cubesat spec](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf)
 
 ## AgilePod
