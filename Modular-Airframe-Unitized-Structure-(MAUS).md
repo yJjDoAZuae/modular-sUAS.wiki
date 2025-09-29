@@ -18,7 +18,7 @@ https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/621941d8e53eb9
 https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf
 
 ## Agilepod
-https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1801/4061718/1000w_q95.jpg
+![image of AgilePod](https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1801/4061718/1000w_q95.jpg)
 https://www.dvidshub.net/news/261164/afrls-agilepod-shows-isr-versatility-during-scorpion-fit-test
 
 ## Shipping containers
