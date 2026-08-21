@@ -1,0 +1,11 @@
+# Line endings. Unix, everywhere, matching the two repositories this wiki
+# documents -- attributes do not cross a repository boundary, so each one needs
+# its own copy. `eol=lf` governs checkout and `text=auto` governs commit, so a
+# CRLF file is normalized on the way into the index rather than being found
+# later by a reader.
+#
+# Nothing here needed converting when this was added on 2026-08-21: all eight
+# pages were already LF. This is here to keep it that way, since a wiki page is
+# as likely to be written in a browser or pasted from elsewhere as edited in a
+# checkout.
+* text=auto eol=lf
